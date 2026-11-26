@@ -1,0 +1,5 @@
+.DS_Store
+__pycache__/
+*.pyc
+releases/strata-atlas-0.2.0-*.zip
+releases/层理图鉴.html
